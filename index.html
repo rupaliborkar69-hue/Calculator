@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    
+    <div class="calculator">
+        <input type="text" id="display" value="0">
+    
+
+    <div id="cal1">
+        <button class="value1" onclick="display2()">AC</button>
+        <!-- <button class="value1">+/-</button> -->
+         <button class="value1" onclick="backspace('⌫')">⌫</button>
+        <button class="value1" onclick="percentage()">%</button>
+        <button class="operator" onclick="myFunction('/')">÷</button>
+    <
+    <div id="cal2">
+        <button class="value" onclick="myFunction('7')">7</button>
+        <button class="value" onclick="myFunction('8')">8</button>
+        <button class="value" onclick="myFunction('9')">9</button>
+        <button class="operator" onclick="myFunction('*')">×</button>
+        </div>
+        <div id="cal3">
+        <button class="value" onclick="myFunction('4')">4</button>
+        <button class="value" onclick="myFunction('5')">5</button>
+        <button class="value" onclick="myFunction('6')">6</button>
+        <button class="operator" onclick="myFunction('-')">-</button>
+        </div>
+        <div id="cal4">
+        <button class="value" onclick="myFunction('1')">1</button>
+        <button class="value" onclick="myFunction('2')">2</button>
+        <button class="value" onclick="myFunction('3')">3</button>
+        <button class="operator" onclick="myFunction('+')">+</button>
+        </div>
+        <div id="cal5">
+        <button class="zero" onclick="myFunction('0')">0</button>
+        <button class="value" onclick="">+/-</button>
+        <button class="value" onclick="myFunction('.')">.</button>
+        <button class="operator" onclick="calculate()">=</button>
+        </div>
+    </div>
+    <script>
+        let display = document.getElementById("display");
+
+function myFunction(value)
+    {
+    if
+        (display.value==0){
+    display.value=value;
+}
+    else{
+        display.value+=value;
+    }
+}
+
+function backspace(){
+    display.value=display.value.slice(0,-1);
+    if(display.value===""){
+       display.value="0";
+}
+}
+
+
+function display2(){
+    display.value = "";
+}
+function percentage() {
+    display.value = display.value / 100;
+}
+
+function calculate() {
+    try {
+        display.value = eval(display.value);
+    } catch {
+        display.value = "Error";
+    }
+
+}
+</script>
+</body>
+</html> 

@@ -1,0 +1,112 @@
+body{
+    margin: 0;
+    padding: 70px;
+    align-items: center;
+    background: black;
+    justify-content: center;
+    display: flex;
+    
+ 
+}
+   
+
+
+.value{
+    margin: 5px;
+    border-radius: 50%;
+    height: 50px;
+    
+    width: 50px;
+    justify-content: center;
+    align-items: center;
+    background: #333333;
+    color: white;
+    border : 1px solid #333333;
+    font-size: large;
+    
+    
+    
+   
+}
+.value1{
+    margin: 5px;
+    border-radius: 50%;
+    height: 50px;
+    
+    width: 50px;
+    font-size:large;
+    justify-content: center;
+    align-items: center;
+    background:#A5A5A5A5;
+    color: white;
+    border: 1px solid #333333;
+    
+
+}
+.zero
+{
+    /* width:50px; */
+    width: 75px;
+    height:75px;
+    /* height: 50px; */
+    border-radius: 60px;
+    text-align:center;
+    background: #333333;
+    border: 1px solid #333333;
+    color: WHITE;
+    font-size: 30px;
+    margin:5px;
+ 
+}
+
+.operator{
+     margin: 5px;
+    border-radius: 50%;
+    height: 50px;
+    
+    width: 50px;
+    font-size:large;
+    justify-content: center;
+    align-items: center;
+    background: orange;
+    color: white;
+    border: 1px solid #333333;
+
+}
+#display{
+    background: black;
+    color: white;
+    height: 120px;
+    /* height: 140px; */
+    width: 330px;
+    border: none;
+    text-align: right;
+    font-size: 40px;
+    outline: none;
+    caret-color: transparent;
+    
+ 
+}
+.value,
+.value1,
+.operator{
+    width: 75px;
+    height: 75px;
+    font-size: 30px;
+    border-radius: 50%;
+} 
+
+
+
+
+
+
+
+    
+   
+   
+   
+   
+    
+
+
